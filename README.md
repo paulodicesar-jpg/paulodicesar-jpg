@@ -1,4 +1,10 @@
-<div align="center">
+<br>
+
+# Paulo Cesar Marinho
+
+`Engenharia de Software · Web, APIs, IA & Back-end`
+
+<br>
 
 <div align="center">
 
