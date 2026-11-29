@@ -1,6 +1,17 @@
 <div align="center">
 
-![Banner](https://capsule-render.vercel.app/api?type=wave&color=0:050811,50:0a192f,100:0284c7&height=170&section=header&text=Paulo%20Cesar%20Marinho&fontSize=38&fontColor=f8fafc&fontAlignY=40&desc=Engenharia%20de%20Software%20%C2%B7%20Web%2C%20APIs%2C%20IA%20%26%20Back-end&descAlignY=63&descSize=14)
+<div align="center">
+
+![Banner](https://capsule-render.vercel.app/api?type=wave&color=0:050811,100:0c4a6e&height=175&section=header&text=Paulo%20Cesar%20Marinho&fontSize=40&fontColor=f8fafc&fontAlignY=45)
+
+<br>
+
+[![GitHub](https://img.shields.io/badge/GITHUB-090D16?style=for-the-badge&logo=github&logoColor=38bdf8)](https://github.com/paulodicesar-jpg)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paulo-cesar-marinho-a13154329/)
+[![Email](https://img.shields.io/badge/EMAIL-0F172A?style=for-the-badge&logo=gmail&logoColor=38bdf8)](mailto:paulocesarmarinhomartinss@gmail.com)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-111827?style=for-the-badge&logo=instagram&logoColor=38bdf8)](https://www.instagram.com/paulo.crsm/)
+
+</div>
 
 <br>
 
