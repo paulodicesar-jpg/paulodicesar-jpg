@@ -2,7 +2,6 @@
 
 *Estudante de Engenharia de Software · Web, APIs, IA & Back-end*
 
----
 <div align="center">
 
 ![Header](https://capsule-render.vercel.app/api?type=wave&color=0:0f172a,100:1e293b&height=175&section=header&text=Paulo%20Cesar&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=&descAlignY=60)
@@ -14,11 +13,13 @@
 <br>
 
 [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/paulodicesar-jpg)
-[![LinkedIn](https://www.linkedin.com/in/paulo-cesar-marinho-a13154329/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paulo-cesar-marinho-a13154329/)
 [![Email](https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:paulocesarmarinhomartinss@gmail.com)
-[![Instagram]([https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/](https://www.instagram.com/paulo.crsm/))
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/paulo.crsm/)
 
 </div>
+
+---
 
 ---
 ## Sobre
