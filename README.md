@@ -1,12 +1,19 @@
-<br>
+<div align="center">
 
-# Paulo Cesar Marinho
+![Banner](https://capsule-render.vercel.app/api?type=wave&color=0:050811,100:0c4a6e&height=175&section=header&text=Paulo%20Cesar%20Marinho&fontSize=40&fontColor=f8fafc&fontAlignY=45)
 
 `Engenharia de Software · Web, APIs, IA & Back-end`
 
 <br>
 
-<div align="center">
+[![GitHub](https://img.shields.io/badge/GITHUB-090D16?style=for-the-badge&logo=github&logoColor=38bdf8)](https://github.com/paulodicesar-jpg)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paulo-cesar-marinho-a13154329/)
+[![Email](https://img.shields.io/badge/EMAIL-0F172A?style=for-the-badge&logo=gmail&logoColor=38bdf8)](mailto:paulocesarmarinhomartinss@gmail.com)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-111827?style=for-the-badge&logo=instagram&logoColor=38bdf8)](https://www.instagram.com/paulo.crsm/)
+
+</div>
+
+---
 
 ![Banner](https://capsule-render.vercel.app/api?type=wave&color=0:050811,100:0c4a6e&height=175&section=header&text=Paulo%20Cesar%20Marinho&fontSize=40&fontColor=f8fafc&fontAlignY=45)
 
