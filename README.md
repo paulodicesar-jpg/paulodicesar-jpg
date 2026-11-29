@@ -1,4 +1,4 @@
-# paulo cesar
+# Paulo Cesar Marinho
 
 *Estudante de Engenharia de Software · Web, APIs, IA & Back-end*
 
