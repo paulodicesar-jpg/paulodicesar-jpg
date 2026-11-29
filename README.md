@@ -1,10 +1,6 @@
-# Paulo Cesar Marinho
-
-*Estudante de Engenharia de Software · Web, APIs, IA & Back-end*
-
 <div align="center">
 
-<svg viewBox="0 0 900 230" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Paulo Cesar - Engenharia de Software">
+<svg viewBox="0 0 900 230" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Paulo Cesar Marinho - Engenharia de Software">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#050811" />
@@ -97,11 +93,11 @@
     text-anchor="middle"
     fill="#f8fafc"
     font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif"
-    font-size="44"
+    font-size="42"
     font-weight="700"
-    letter-spacing="1.5"
+    letter-spacing="1.2"
   >
-    Paulo Cesar
+    Paulo Cesar Marinho
   </text>
 
   <!-- Linha decorativa azul sob o nome -->
@@ -135,14 +131,13 @@
 
 ---
 
----
 ## Sobre
 
 Sou estudante de **Engenharia de Software** e gosto de aprender construindo projetos na prática. Ultimamente tenho focado bastante em **front-end**, mas também tenho interesse em **back-end**, consumo de **APIs** e no uso de **IA** como aliada no desenvolvimento e nos estudos.
 
 ## Formação
 
-* **Bacharelado em Engenharia de Software** *(em andamento)*
+- **Bacharelado em Engenharia de Software** *(em andamento)*
 
 ## Áreas de interesse
 
