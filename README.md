@@ -3,7 +3,24 @@
 *Estudante de Engenharia de Software · Web, APIs, IA & Back-end*
 
 ---
+<div align="center">
 
+![Header](https://capsule-render.vercel.app/api?type=wave&color=0:0f172a,100:1e293b&height=175&section=header&text=Paulo%20Cesar&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=&descAlignY=60)
+
+<br>
+
+`Engenharia de Software`
+
+<br>
+
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/paulodicesar-jpg)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
+[![Email](https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seu-email@exemplo.com)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/)
+
+</div>
+
+---
 ## Sobre
 
 Sou estudante de **Engenharia de Software** e gosto de aprender construindo projetos na prática. Ultimamente tenho focado bastante em **front-end**, mas também tenho interesse em **back-end**, consumo de **APIs** e no uso de **IA** como aliada no desenvolvimento e nos estudos.
