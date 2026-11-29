@@ -8,8 +8,6 @@
 
 Sou estudante de **Engenharia de Software** e gosto de aprender construindo projetos na prática. Ultimamente tenho focado bastante em **front-end**, mas também tenho interesse em **back-end**, consumo de **APIs** e no uso de **IA** como aliada no desenvolvimento e nos estudos.
 
-O **ElyMedia** marca o meu **primeiro projeto usando TypeScript**, servindo como laboratório prático para evoluir na organização de código, interfaces e integração com catálogos externos.
-
 ## Formação
 
 * **Bacharelado em Engenharia de Software** *(em andamento)*
