@@ -37,7 +37,7 @@ Sou estudante de **Engenharia de Software** e gosto de aprender construindo proj
 | :--- | :--- |
 | **[ElyMedia](https://github.com/paulodicesar-jpg/ElyMedia)** | Aplicação web em Angular para organizar e avaliar filmes, séries, livros e jogos, com busca em catálogos externos e backup/restauração em JSON *(primeiro projeto em TypeScript)*. |
 | **[ESfront](https://esfront-cyan.vercel.app/)** | Aplicação web estática para apoio didático no tópico de Árvores em Estrutura de Dados *(BST, Binária e Ternária)*. |
-| **[BookBiblio](https://github.com/paulodicesar-jpg/BookBiblio)** | Aplicação desktop puramente back-end em Java (Swing) para gerenciar o acervo, os empréstimos e a conservação de obras de uma biblioteca.*. |
+| **[BookBiblio](https://github.com/paulodicesar-jpg/BookBiblio)** | Aplicação desktop puramente back-end em Java (Swing) para gerenciar o acervo, os empréstimos e a conservação de obras de uma biblioteca.* |
 
 ## Stack
 
