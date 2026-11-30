@@ -1,6 +1,6 @@
 <div align="center">
 
-![Banner](https://capsule-render.vercel.app/api?type=wave&color=0:050811,100:0c4a6e&height=175&section=header&text=Paulo%20Cesar%20Marinho&fontSize=40&fontColor=f8fafc&fontAlignY=46)
+![Banner](https://capsule-render.vercel.app/api?type=wave&color=0:050811,100:0c4a6e&height=175&section=header&text=Paulo%20Cesar%20Marinho&fontSize=40&fontColor=cbd5e1&fontAlignY=46)
 
 `Engenharia de Software · Web, APIs, IA & Back-end`
 
