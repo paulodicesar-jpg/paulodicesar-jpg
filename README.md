@@ -36,7 +36,7 @@ Sou estudante de **Engenharia de Software** e gosto de aprender construindo proj
 | Projeto | Descrição |
 | :--- | :--- |
 | **[ElyMedia](https://github.com/paulodicesar-jpg/ElyMedia)** | Aplicação web em Angular para organizar e avaliar filmes, séries, livros e jogos, com busca em catálogos externos e backup/restauração em JSON *(primeiro projeto em TypeScript)*. |
-| **[ESfront]([https://github.com/paulodicesar-jpg/ElyMedia](https://esfront-cyan.vercel.app/))** |Aplicação web estática para apoio didático no tópico de Árvores em Estrutura de Dados*. |
+| **[ESfront]((https://esfront-cyan.vercel.app/))** |Aplicação web estática para apoio didático no tópico de Árvores em Estrutura de Dados*. |
 
 ## Stack
 
